@@ -12,3 +12,6 @@
 
 **Swagger** -документация доступна по адресу:
 http://localhost:8989/api/documentation
+
+Ссылка для скачивания Postman - коллекции для тестирования:
+https://drive.google.com/file/d/1RBh0oHjhvtERH_Wm-Z15XN5tIs5b1dNo/view?usp=sharing
